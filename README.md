@@ -1,28 +1,20 @@
-# Responsive Expand Card Animation 
+# Same Tree
 
-This project is part of a YouTube tutorial in which we build a responsive expand card animation from scratch using HTML & CSS
+a forest walks website where one tree goes through four seasons It works on phones and computers.
 
-## Project Features
-- Fully responsive expand card (Mobile First Methodology).
-- Clear and semantic HTML structure.
-- Use of CSS variables.
-- Smooth animations with CSS.
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-## [🎬 Watch it on YouTube](https://youtu.be/C_kVSFaYmeg)
+## Run it
 
-## Download the source code directly
-1. Click the green **code** button.
-2. Click **Download ZIP**.
-3. Extract the ZIP file and open the project in your code editor.
+Open `index.html` in a browser. There is nothing to install.
 
-## Clone or Fork the repository
-You can **clone** the repository to your local machine or **fork** it in your GitHub account to obtain the source code.
+## Change it
 
-```bash
-# Clone the repository using HTTPS
-git clone https://github.com/bedimcode/responsive-expand-card.git
-```
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-Designed & developed with ❤️ by **[Bedimcode](https://www.youtube.com/@Bedimcode)**
+This is a demo. Orders are not sent anywhere.
 
-![preview img](/preview.png)
+## Source
+
+Based on Responsive Expand Card The page, styles and scripts were rewritten; the images come from the original.
